@@ -1,0 +1,14 @@
+{
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Spring Boot-SpringBootJobPortalAppApplication<spring-boot-job-portal-app>",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "mainClass": "com.mahmudalam.jobportal.spring_boot_job_portal_app.SpringBootJobPortalAppApplication",
+      "projectName": "spring-boot-job-portal-app",
+      "args": "",
+      "envFile": "${workspaceFolder}/.env"
+    }
+  ]
+}
